@@ -1,12 +1,12 @@
 # AI Dev Notes 🧠
 
-> Weekly learning log by [Khandakar Musanna](https://github.com/Khandakar-59038) — BSc CS student in Copenhagen building real software with AI as a force multiplier.
+> Weekly learning log by [Khandakar Musanna](https://github.com/Khandakar-59038) — final-year BSc CS student in Copenhagen building real software with AI as a force multiplier.
 
 ---
 
 ## What this is
 
-I'm a 2nd-year Computer Science student. I build things, break things, and figure things out — with Claude, GitHub Copilot, and ChatGPT as my daily co-pilots.
+I'm a final-year Computer Science student. I build things, break things, and figure things out — with Claude, GitHub Copilot, and ChatGPT as my daily co-pilots.
 
 This repo is my public learning log. One entry per week (or whenever something clicks). Raw, honest, and practical.
 
